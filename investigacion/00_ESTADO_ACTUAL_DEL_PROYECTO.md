@@ -5,18 +5,18 @@
 - Etapa: borrador inicial del protocolo y factibilidad documental.
 - Propósito confirmado: investigación universitaria de posgrado con tutoría rigurosa, coordinación y conservación de avances.
 - Skill: `.agents/skills/tutor-investigacion-enighur/SKILL.md`.
-- Equipo: dos estudiantes. Tutor/director pendiente de designación; el usuario pide dejar ese campo en blanco hasta conocerlo. Correos personales y ORCID se completarán después. Datos de contacto identificables se mantienen en respaldo local cifrado.
-- Formularios: Doc. 3 se incluirá por constar en la lista general CEISH. Consentimiento individual probablemente no aplica al análisis de datos públicos sin contacto, sujeto a verificar desidentificación y documentarlo en Doc. 4.1. Elegir un firmante como investigador principal; pendiente.
+- Equipo: dos estudiantes. El usuario será investigador principal formal; José Hidalgo será investigador 2. Tutor/director pendiente de designación y se dejará en blanco. Correos personales y ORCID se completarán después. Los datos identificativos tienen respaldo cifrado.
+- Formularios: Doc. 3 se incluirá por constar en la lista general CEISH. El Doc. 5 como consentimiento individual no aplica al análisis secundario de ENIGHUR; justificarlo en Doc. 4.1. El Documento 3 se llenará con la plantilla oficial, usando el ejemplo de la Dra. Esther como guía y adaptando el contenido al proyecto.
 - Plazo propuesto, aún no aprobado: febrero–mayo de 2027 si el CEISH aprueba en enero; reservar junio–agosto para correcciones y trámites de graduación. El mensaje original omitió marzo al enumerar cuatro meses.
-- Presupuesto autofinanciado: el usuario propone USD 10.000. Desglose real de pagos y aportes en especie pendiente; no ingresar como monto definitivo sin sustento.
+- Presupuesto autofinanciado: meta USD 10.000. El desglose incluirá las horas de trabajo de ambos estudiantes, herramientas de nube, internet y equipo valorados según uso, con pagos y aportes en especie diferenciados; cálculo pendiente.
 - Borrador para revisión: [Documento 4.1 en Vancouver](protocolo/Protocolo_ENIGHUR_Vancouver_v0.2_2026-12-09.docx) y [copia de trabajo con citación APA 7](protocolo/Protocolo_ENIGHUR_APA7_v0.2_2026-12-09.docx).
 - Autoridad/rúbrica y requisitos PUCE: aún no aportados.
 - Formato CEISH-PUCE: Vancouver según la guía del Documento 4.1. La copia APA 7 es para trabajo académico.
 - Título y pregunta institucionales confirmados como referencia de trabajo. Diagnóstico y operacionalización preliminar en [ficha v0.2](PLANTEAMIENTO_v0.2_2026-12-09.md). Edición ENIGHUR 2024–2025 y documentación verificadas.
 - Decisiones confirmadas: crear tutor y registros persistentes (DEC-0001) y conservar título y pregunta institucionales (DEC-0003).
 - Alertas abiertas: ALT-0001, cobertura de compras al integrar F2/F3; ALT-0002, falta objetivo específico que analice asociación del gasto fuera del hogar.
-- Secciones por consolidar: DEC-0004 con definiciones operativas recomendadas aún pendiente de adopción; plan estadístico y modelos de asociación aún no definidos ni ejecutados. Añadir objetivo sobre asociación con el gasto, conservando título y pregunta institucionales.
-- Próxima tarea, cuando el investigador autorice: revisar DEC-0004, cerrar el objetivo y plan estadístico, costear el presupuesto y luego armonizar matriz, Doc. 4.1 y formularios administrativos. Esta sesión no modificó formularios.
+- DEC-0004 adoptada: definiciones operativas de gasto fuera y compra rápida. Falta implementarlas en la matriz y el protocolo. El usuario confirmó añadir el objetivo sobre asociación con gasto; falta definir covariables y método de encuesta compleja. Aún no se han ejecutado modelos de asociación.
+- Próxima tarea, cuando el investigador autorice: implementar DEC-0004, ajustar el objetivo y plan estadístico, costear USD 10.000 incluyendo trabajo de ambos estudiantes y valorar herramientas según uso, luego armonizar matriz, Doc. 4.1 y formularios. Esta sesión no modificó formularios.
 - Archivo cronológico: copia local en `CONVERSACIONES.md`. El [procedimiento de respaldo cifrado](../respaldos/README.md) documenta la exportación y la recuperación.
 - Archivos de continuidad: IDEAS.md, DECISIONES.md, ALERTAS.md, BITACORA.md y FUENTES.md en esta carpeta.
 - Versionado: el avance compartible se conserva en Git. Las seis copias de ejemplo con datos personales permanecen en el entorno y están excluidas de Git.
@@ -29,4 +29,4 @@
 
 - Microdatos ENIGHUR: auditoría inicial completada, con dos totales oficiales reproducidos y conteo de compra conciliado entre bases. [Guía y controles](auditoria-enighur/GUIA_MANUAL.md) · [Matriz y flujo](auditoria-enighur/Auditoria_ENIGHUR_v0.1.zip).
 
-- Definiciones operativas recomendadas y comprobación de sensibilidad: [DEC-0004](auditoria-enighur/PROPUESTA_DEFINICIONES_v0.1.md), pendiente de adopción.
+- Definiciones operativas adoptadas (DEC-0004) y comprobación de sensibilidad: [detalle](auditoria-enighur/PROPUESTA_DEFINICIONES_v0.1.md).

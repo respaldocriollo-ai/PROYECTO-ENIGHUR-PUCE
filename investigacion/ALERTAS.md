@@ -16,3 +16,8 @@ Cruce y conteos F2/F3 comprobados para registros positivos. Los conjuntos de hog
 ## ALT-0002 — Alineación del objetivo sobre gasto
 
 2026-12-09. Alta, abierta. La pregunta institucional pide identificar características asociadas tanto al gasto fuera del hogar como a la compra de comida rápida; los objetivos actuales describen/comparan el gasto, pero no especifican su análisis de asociación. Esto dejaría parte de la pregunta sin respuesta analítica. El usuario autorizó añadir un objetivo específico para el gasto. Acción: proponer texto y método con diseño muestral, y armonizar matriz y protocolo tras revisión.
+
+
+### Seguimiento de ALT-0002 — 2026-12-09
+
+El investigador confirmó que se añadirá el objetivo de asociación con el gasto fuera del hogar. La alerta permanece abierta hasta que el objetivo y el método se incorporen en la versión revisada del protocolo y se armonicen con la matriz.

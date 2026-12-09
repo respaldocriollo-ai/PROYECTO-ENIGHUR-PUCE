@@ -1,6 +1,6 @@
 # Propuesta para cerrar los indicadores ENIGHUR
 
-Fecha: 9 de diciembre de 2026. Recomendación del tutor, pendiente de adopción por el equipo. Se mantiene el título y la pregunta institucionales.
+Fecha: 9 de diciembre de 2026. Definiciones adoptadas por el investigador el 2026-12-09. Su implementación en el protocolo y la matriz queda pendiente para la siguiente fase. Se mantiene el título y la pregunta institucionales.
 
 ## Gasto fuera del hogar
 

@@ -35,7 +35,13 @@ El registro inicial de conversaciones se conserva localmente. Su versión anteri
 
 ## Respaldo conversacional actualizado
 
-`respaldo-20261209T223024Z-nj3lwIeI.age` es una copia cifrada del registro de proyecto disponible en `investigacion/CONVERSACIONES.md` a esa fecha. Ese registro es una reconstrucción: conserva los mensajes del investigador que están disponibles y resume varias respuestas anteriores; no equivale a una exportación literal de todos los chats. Para incorporar transcripciones exactas de otros chats, el investigador debe exportarlas y entregarlas para su archivo. La reconstrucción no incluye identificadores directos ni secretos. Los datos identificables del equipo permanecen en un archivo cifrado local fuera de Git. Los artículos completos también permanecen fuera de Git por las licencias de redistribución heterogéneas.
+`respaldo-20261209T223024Z-nj3lwIeI.age` es una copia cifrada del registro de proyecto disponible en `investigacion/CONVERSACIONES.md` a esa fecha. Ese registro es una reconstrucción: conserva los mensajes del investigador que están disponibles y resume varias respuestas anteriores; no equivale a una exportación literal de todos los chats. Para incorporar transcripciones exactas de otros chats, el investigador debe exportarlas y entregarlas para su archivo. La reconstrucción no incluye identificadores directos ni secretos. Los datos identificables del equipo tienen un respaldo separado cifrado en `respaldos/equipo-ceish-2026-12-09.md.age`; solo se publica el ciphertext. La copia de trabajo permanece en `respaldos/local/`, que está excluida de Git. Los artículos completos también permanecen fuera de Git por las licencias de redistribución heterogéneas.
 
 
 La actualización final de la misma sesión se guardó en `respaldo-20261209T223235Z-Dz3h1q7l.age`; incluye la nota de verificación remota del respaldo anterior. Ambos archivos son copias cifradas versionadas y se pueden descargar desde el repositorio.
+
+
+El usuario autorizó guardar también el respaldo cifrado del equipo en GitHub. La clave privada sigue bajo custodia del usuario; nunca se almacena en el repositorio.
+
+
+La copia conversacional más reciente, con las instrucciones registradas el 2026-12-09, está en `respaldo-20261209T224501Z-yZBcKCmi.age`. El backup de datos del equipo y el registro de conversación son archivos cifrados independientes.
