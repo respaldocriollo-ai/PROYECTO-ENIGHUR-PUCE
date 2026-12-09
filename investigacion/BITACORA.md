@@ -59,3 +59,8 @@ El investigador solicita pausar la edición de formularios hasta aclarar decisio
 ## 2026-12-09 — Confirmación de decisiones y respaldo privado
 
 El investigador confirmó que será el investigador principal formal y designó a José Hidalgo como investigador 2. El tutor/director, correos personales y ORCID quedan pendientes. Se confirmó incluir Doc. 3 según la lista general CEISH; justificar en Doc. 4.1 que el consentimiento individual no aplica al análisis secundario de microdatos públicos sin contacto, y no llenar Doc. 5 como consentimiento de participantes. DEC-0004 fue adoptada; su implementación en matriz y protocolo se hará en una fase posterior. Se confirmó añadir un objetivo de asociación con gasto fuera del hogar. Para el presupuesto autofinanciado de USD 10.000 se debe costear el tiempo de ambos estudiantes, recursos de nube, internet y equipo según uso real, distinguiendo dinero de aportes en especie. Se conserva la recomendación de cuatro meses febrero–mayo de 2027 si la aprobación llega en enero. No se modificaron formularios. El usuario autorizó respaldar en GitHub los archivos cifrados del registro conversacional y del equipo.
+
+
+### Verificación de respaldos — 2026-12-09
+
+Los archivos `respaldos/equipo-ceish-2026-12-09.md.age` y el respaldo conversacional de esta sesión se publicaron cifrados en GitHub, rama `main`, commit `447c50c`. Se descargaron las dos copias remotas y se verificó coincidencia SHA-256 con los archivos locales. El registro conversacional es reconstruido, no una exportación literal. No se editaron formularios ni presupuesto.

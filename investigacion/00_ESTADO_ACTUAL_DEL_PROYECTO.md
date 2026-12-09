@@ -5,7 +5,7 @@
 - Etapa: borrador inicial del protocolo y factibilidad documental.
 - Propósito confirmado: investigación universitaria de posgrado con tutoría rigurosa, coordinación y conservación de avances.
 - Skill: `.agents/skills/tutor-investigacion-enighur/SKILL.md`.
-- Equipo: dos estudiantes. El usuario será investigador principal formal; José Hidalgo será investigador 2. Tutor/director pendiente de designación y se dejará en blanco. Correos personales y ORCID se completarán después. Los datos identificativos tienen respaldo cifrado.
+- Equipo: dos estudiantes. El usuario será investigador principal formal; José Hidalgo será investigador 2. Tutor/director pendiente de designación y se dejará en blanco. Correos personales y ORCID se completarán después. Los datos identificativos tienen respaldo cifrado en GitHub [archivo de equipo](../respaldos/equipo-ceish-2026-12-09.md.age) y copia local excluida de Git.
 - Formularios: Doc. 3 se incluirá por constar en la lista general CEISH. El Doc. 5 como consentimiento individual no aplica al análisis secundario de ENIGHUR; justificarlo en Doc. 4.1. El Documento 3 se llenará con la plantilla oficial, usando el ejemplo de la Dra. Esther como guía y adaptando el contenido al proyecto.
 - Plazo propuesto, aún no aprobado: febrero–mayo de 2027 si el CEISH aprueba en enero; reservar junio–agosto para correcciones y trámites de graduación. El mensaje original omitió marzo al enumerar cuatro meses.
 - Presupuesto autofinanciado: meta USD 10.000. El desglose incluirá las horas de trabajo de ambos estudiantes, herramientas de nube, internet y equipo valorados según uso, con pagos y aportes en especie diferenciados; cálculo pendiente.

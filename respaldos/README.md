@@ -45,3 +45,6 @@ El usuario autorizó guardar también el respaldo cifrado del equipo en GitHub. 
 
 
 La copia conversacional más reciente, con las instrucciones registradas el 2026-12-09, está en `respaldo-20261209T224501Z-yZBcKCmi.age`. El backup de datos del equipo y el registro de conversación son archivos cifrados independientes.
+
+
+La copia final con la confirmación de roles, adopción de DEC-0004 y verificación de publicación se encuentra en `respaldo-20261209T224720Z-YJ1bdTFE.age`.
