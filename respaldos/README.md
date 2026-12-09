@@ -1,0 +1,31 @@
+# Respaldos cifrados del proyecto ENIGHUR
+
+Los respaldos se cifran con [age](https://github.com/FiloSottile/age) antes de incorporarlos a Git. El archivo `destinatarios.txt` contendrá únicamente claves públicas `age1…` de las personas autorizadas. Cada persona conserva su identidad privada en un dispositivo propio y en una copia segura fuera del repositorio. Cualquiera de los destinatarios configurados puede descifrar el respaldo.
+
+## Configuración en Windows
+
+En PowerShell, instala age y vuelve a abrir PowerShell después de la instalación.
+
+```powershell
+winget install --id FiloSottile.age -e
+```
+
+Genera tu identidad en tu carpeta de usuario. Comparte solamente la clave pública impresa por age-keygen, que comienza por `age1`.
+
+```powershell
+age-keygen -o "$env:USERPROFILE\enighur-identidad.agekey"
+```
+
+## Archivar y restaurar
+
+1. Conserva la exportación completa de cada chat del proyecto fuera del árbol de Git o en `respaldos/local/`. Si una exportación contiene otros chats, extrae el chat pertinente y sus adjuntos antes de archivarlos. El tutor puede respaldar los intercambios a los que tiene acceso y las exportaciones recibidas. Anota si el contenido es una exportación completa o una reconstrucción parcial dentro del archivo que se cifrará.
+2. En el entorno Linux del proyecto ejecuta `bash respaldos/cifrar.sh /ruta/al/archivo-local`. El script lee el archivo y crea un `.age` con nombre opaco. Incluye en Git solo ese resultado y comprueba su presencia en GitHub. Guarda una nueva versión por exportación. Un respaldo mayor de 95 MiB debe separarse en archivos más pequeños.
+3. Para verificar la recuperación en Windows, guarda el archivo cifrado en tu computador y ejecuta lo siguiente en PowerShell. Elige el nombre y la extensión del archivo original.
+
+```powershell
+age -d -i "$env:USERPROFILE\enighur-identidad.agekey" -o ".\recuperado.zip" ".\respaldo.age"
+```
+
+Comprueba que la copia recuperada abre y contiene el chat y sus adjuntos. La clave privada no se envía por chat ni se sube a GitHub. La pérdida de todas las identidades autorizadas impide recuperar las copias cifradas.
+
+El registro inicial de conversaciones se conserva localmente. Su versión anterior se publicó en claro en el commit `a6e3620`. Retirarla de la versión actual no elimina ese historial ni las copias ya descargadas. Si hay que eliminar o limitar el acceso a versiones anteriores, eso se gestiona por separado.

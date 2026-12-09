@@ -1,0 +1,6 @@
+
+# Conversaciones, material de respaldo sin cifrar y claves privadas.
+/investigacion/CONVERSACIONES.md
+/respaldos/local/
+/respaldos/.cifrado.*
+*.agekey

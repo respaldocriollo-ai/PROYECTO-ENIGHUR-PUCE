@@ -13,7 +13,7 @@
 - Alertas de errores observados: ALT-0001, cobertura de compras al integrar F2 y F3.
 - Secciones por consolidar: definiciones operativas y plan estadístico pendientes de auditoría.
 - Próxima tarea: auditar los microdatos y la sintaxis oficial, construir el mapa de códigos y validar un agregado publicado.
-- Archivo cronológico: [CONVERSACIONES.md](CONVERSACIONES.md). Incluye la reconstrucción inicial y el punto de partida para el guardado por turno.
+- Archivo cronológico: copia local en `CONVERSACIONES.md`. El [procedimiento de respaldo cifrado](../respaldos/README.md) documenta la exportación y la recuperación.
 - Archivos de continuidad: IDEAS.md, DECISIONES.md, ALERTAS.md, BITACORA.md y FUENTES.md en esta carpeta.
 - Versionado: el avance compartible se conserva en Git. Las seis copias de ejemplo con datos personales permanecen en el entorno y están excluidas de Git.
 
