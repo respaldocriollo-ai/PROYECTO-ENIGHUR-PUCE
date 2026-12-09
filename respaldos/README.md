@@ -1,6 +1,6 @@
 # Respaldos cifrados del proyecto ENIGHUR
 
-Los respaldos se cifran con [age](https://github.com/FiloSottile/age) antes de incorporarlos a Git. El archivo `destinatarios.txt` contendrá únicamente claves públicas `age1…` de las personas autorizadas. Cada persona conserva su identidad privada en un dispositivo propio y en una copia segura fuera del repositorio. Cualquiera de los destinatarios configurados puede descifrar el respaldo.
+Los respaldos se cifran con [age](https://github.com/FiloSottile/age) antes de incorporarlos a Git. El archivo `destinatarios.txt` contiene únicamente claves públicas `age1…` de las personas autorizadas. Cada persona conserva su identidad privada en un dispositivo propio y en una copia segura fuera del repositorio. Cualquiera de los destinatarios configurados puede descifrar el respaldo.
 
 ## Configuración en Windows
 
@@ -17,6 +17,8 @@ age-keygen -o "$env:USERPROFILE\enighur-identidad.agekey"
 ```
 
 ## Archivar y restaurar
+
+El destinatario actual usa una clave `age1pq`. Usa una versión de age compatible con claves poscuánticas, como la 1.4.0. El primer respaldo contiene un registro de trabajo reconstruido en Markdown. Al restaurarlo, usa `recuperado.md` como nombre de salida.
 
 1. Conserva la exportación completa de cada chat del proyecto fuera del árbol de Git o en `respaldos/local/`. Si una exportación contiene otros chats, extrae el chat pertinente y sus adjuntos antes de archivarlos. El tutor puede respaldar los intercambios a los que tiene acceso y las exportaciones recibidas. Anota si el contenido es una exportación completa o una reconstrucción parcial dentro del archivo que se cifrará.
 2. En el entorno Linux del proyecto ejecuta `bash respaldos/cifrar.sh /ruta/al/archivo-local`. El script lee el archivo y crea un `.age` con nombre opaco. Incluye en Git solo ese resultado y comprueba su presencia en GitHub. Guarda una nueva versión por exportación. Un respaldo mayor de 95 MiB debe separarse en archivos más pequeños.
