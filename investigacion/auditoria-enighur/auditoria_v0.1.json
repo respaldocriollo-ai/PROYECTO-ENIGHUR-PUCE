@@ -1,0 +1,154 @@
+{
+  "fuentes": {
+    "microdatos_sha256": "7f5b898c625435012d0ff449d8547d30e41339fb5059c4304f62f2a76fe4856e",
+    "tabulados_sha256": "077d6c9634dcec15f927ef6733d10e0ed8176b854b58aa8531d0a89442116147"
+  },
+  "hogares": 35398,
+  "claves_duplicadas": 0,
+  "claves_vacias": 0,
+  "exclusiones_hogares": 0,
+  "ponderadores_no_positivos": 0,
+  "estratos": 133,
+  "upm": 3425,
+  "hogares_unipersonales": 5164,
+  "bases_anchas": {
+    "codigos_d1": 900,
+    "codigos_g111": 77,
+    "codigos_g112": 10,
+    "diferencias_maximas_usd": {
+      "d1": 2.2737367544323206e-13,
+      "g111": 2.2737367544323206e-13,
+      "g112": 0.0,
+      "d11": 2.2737367544323206e-13
+    },
+    "hogares_diferencia_superior_0_01": {
+      "d1": 0,
+      "g111": 0,
+      "g112": 0,
+      "d11": 0
+    },
+    "diferencias_maximas_exactas_G111_mas_G112": 7.105427357601002e-14
+  },
+  "tabulados": {
+    "d1": {
+      "tabulado_2_1_3": 778733636.696796,
+      "replicado": 778733636.6967957,
+      "diferencia": -2.384185791015625e-07
+    },
+    "d11": {
+      "tabulado_2_1_3": 328713241.020433,
+      "replicado": 328713241.0204334,
+      "diferencia": 4.172325134277344e-07
+    }
+  },
+  "filas_base_integrada": 3949767,
+  "codigos_8_digitos_en_integrada": 3949767,
+  "filas_por_modulo": {
+    "Gastos Diarios": 822078,
+    "Gastos Personales": 248410,
+    "Gastos Semestrales": 348816,
+    "Gastos Anuales": 306967,
+    "Gastos Mensuales": 2133775,
+    "Gastos Trimestrales": 89721
+  },
+  "lectura_composicion": {
+    "filas": 117758,
+    "claves_persona_duplicadas": 0,
+    "filas_sin_hogar": 0,
+    "hogares_diferencia_vs_NUMPERS": 0,
+    "edades_faltantes_o_fuera_de_0_a_120": 0,
+    "hogares_con_edades_menores_de_18": 19724
+  },
+  "fuentes_de_compra": {
+    "Gastos Diarios": {
+      "archivo": "ENIGHUR_F2_GDIARIOS_SECCION3",
+      "filas_primarias": 38566,
+      "hogares_con_filas": 12493,
+      "filas_primarias_sin_enlace": 0,
+      "codigos_notacion_cientifica": 38566,
+      "filas_rapidas_mon_por_etiqueta": 2425,
+      "hogares_rapida_por_etiqueta": 2047,
+      "filas_integradas_pago": 2425,
+      "hogares_integrados_pago": 2047,
+      "hogares_solo_por_etiqueta": 0,
+      "hogares_solo_en_integrada": 0,
+      "hogares_unipersonales_con_compra": 62
+    },
+    "Gastos Personales": {
+      "archivo": "ENIGHUR_F3_GPERSONALES",
+      "filas_primarias": 248410,
+      "hogares_con_filas": 33678,
+      "filas_primarias_sin_enlace": 0,
+      "codigos_notacion_cientifica": 248410,
+      "filas_rapidas_mon_por_etiqueta": 11649,
+      "hogares_rapida_por_etiqueta": 8341,
+      "filas_integradas_pago": 11649,
+      "hogares_integrados_pago": 8341,
+      "hogares_solo_por_etiqueta": 0,
+      "hogares_solo_en_integrada": 0,
+      "hogares_unipersonales_con_compra": 472
+    }
+  },
+  "registros_candidatos": 14514,
+  "registros_monetarios_positivos": 14074,
+  "registros_no_monetarios": 439,
+  "registros_pago_ambiguo": 1,
+  "detalle_pago_ambiguo": [
+    {
+      "modulo": "Gastos Personales",
+      "codccif": "11111299",
+      "forma": 7.0,
+      "pago": 1.0,
+      "valor_monetario": null,
+      "porcentaje": null
+    }
+  ],
+  "registros_sin_hogar": 0,
+  "hogares_registro_positivo": 9670,
+  "hogares_sin_registro_positivo": 25728,
+  "hogares_brecha_ancho_vs_integrado": 0,
+  "hogares_solo_diarios": 1329,
+  "hogares_solo_personales": 7623,
+  "hogares_ambos_modulos": 718,
+  "sensibilidad": {
+    "hogares_sin_clasificar_si_falta_monto_en_su_unico_registro": 0,
+    "hogares_registro_positivo_sin_f2_en_unipersonales": 9620,
+    "porcentaje_sin_f2_en_unipersonales": 27.136868512695234
+  },
+  "tipos": {
+    "Hamburguesas y hot dogs": {
+      "filas_pago": 2232,
+      "hogares": 2005,
+      "porcentaje_ponderado_entre_compradores": 25.53
+    },
+    "Pizzas": {
+      "filas_pago": 849,
+      "hogares": 815,
+      "porcentaje_ponderado_entre_compradores": 9.6979
+    },
+    "Pollo broster o asado": {
+      "filas_pago": 1281,
+      "hogares": 1186,
+      "porcentaje_ponderado_entre_compradores": 12.7978
+    },
+    "Salchipapas y afines": {
+      "filas_pago": 8692,
+      "hogares": 6923,
+      "porcentaje_ponderado_entre_compradores": 68.1637
+    },
+    "Otras comidas rápidas": {
+      "filas_pago": 1020,
+      "hogares": 907,
+      "porcentaje_ponderado_entre_compradores": 9.2558
+    }
+  },
+  "chequeos_puntuales": {
+    "media_mensual_ponderada_g111_usd": 59.66090851640744,
+    "total_ponderado_g111_usd": 325847892.1601424,
+    "total_ponderado_denominador_d1_g111_usd": 1104581528.8569381,
+    "peso_presupuestario_pct": 29.49966875666859,
+    "hogares_g111_cero": 10935,
+    "hogares_denominador_cero": 555,
+    "proporcion_registro_positivo_pct": 27.260481446258606
+  }
+}
