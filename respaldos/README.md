@@ -36,3 +36,6 @@ El registro inicial de conversaciones se conserva localmente. Su versión anteri
 ## Respaldo conversacional actualizado
 
 `respaldo-20261209T223024Z-nj3lwIeI.age` es una copia cifrada del registro de proyecto disponible en `investigacion/CONVERSACIONES.md` a esa fecha. Ese registro es una reconstrucción: conserva los mensajes del investigador que están disponibles y resume varias respuestas anteriores; no equivale a una exportación literal de todos los chats. Para incorporar transcripciones exactas de otros chats, el investigador debe exportarlas y entregarlas para su archivo. La reconstrucción no incluye identificadores directos ni secretos. Los datos identificables del equipo permanecen en un archivo cifrado local fuera de Git. Los artículos completos también permanecen fuera de Git por las licencias de redistribución heterogéneas.
+
+
+La actualización final de la misma sesión se guardó en `respaldo-20261209T223235Z-Dz3h1q7l.age`; incluye la nota de verificación remota del respaldo anterior. Ambos archivos son copias cifradas versionadas y se pueden descargar desde el repositorio.
