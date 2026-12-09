@@ -15,3 +15,7 @@ Formato: ID | base/plataforma | fecha | ecuación exacta | filtros | resultados 
 ## FUE-0002 — Requisitos del CEISH de la PUCE
 
 Consulta y descarga del 2026-12-09. [Página oficial](https://puceapex.puce.edu.ec/web/ceish/requisitos/) · [Inventario y originales](Requisitos%20para%20la%20presentaci%C3%B3n%20de%20proyectos/INDICE.md).
+
+## FUE-0003 — Búsqueda dirigida en PubMed
+
+2026-12-09. Cinco ecuaciones, 952 coincidencias, 869 PMID únicos y 15 artículos seleccionados con PDF y JATS completos. Se verificaron títulos, DOI y acceso. [Biblioteca PubMed](bibliografia-pubmed/README.md) · [Búsqueda](bibliografia-pubmed/BUSQUEDA.md) · [Fichas](bibliografia-pubmed/FICHAS.md).

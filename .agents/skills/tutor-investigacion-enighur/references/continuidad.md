@@ -35,3 +35,9 @@ Mantener `investigacion/CONVERSACIONES.md` como registro cronológico de los int
 Usar fecha e ID de conversación y enlazar las decisiones, alertas o documentos que se deriven. Conservar alternativas descartadas. Omitir secretos y datos identificables e indicar la omisión sin copiar su contenido. Registrar cualquier tramo inaccesible como pendiente. Revisar el estado real del respaldo al cerrar la sesión. El archivo cubre los intercambios a los que tiene acceso el tutor durante su trabajo.
 
 Mantener el registro de conversaciones y las exportaciones sin cifrar fuera de Git. Seguir `respaldos/README.md` para archivar las copias que el usuario autorice. Incluir en Git solamente el respaldo cifrado. Si todavía no hay destinatario público o exportación, conservar el material disponible localmente y declarar qué falta. No publicar claves privadas ni reconstruir mensajes inaccesibles.
+
+## Entregas descargables
+
+El investigador requiere que pueda guardar los entregables en su computador. Al entregar los archivos solicitados, además de conservar el original en el proyecto, preparar una copia en la carpeta de descargas compartida del entorno y enlazarla en el chat. Comprobar que las copias abren y corresponden a la versión entregada. Cuando un encargo incluya varios archivos, ofrecer también un ZIP verificado. Usar un canal de entrega alternativo autorizado cuando el cliente no permita guardar archivos del entorno.
+
+En formularios institucionales, partir del archivo oficial y escribir en sus campos o espacios de respuesta. Conservar rótulos, instrucciones, encabezados, pies, estilos y secciones. Comprobar contra la plantilla y la guía el recuento de palabras de cada sección, las páginas del cuerpo y la colocación de encabezados después de renderizar. Si el visor no ofrece descarga, probar un enlace web directo por un canal autorizado y verificar que entrega los bytes del archivo correcto.

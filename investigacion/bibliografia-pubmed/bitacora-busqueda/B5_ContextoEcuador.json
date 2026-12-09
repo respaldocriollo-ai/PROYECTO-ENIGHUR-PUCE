@@ -1,0 +1,71 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "51",
+    "retmax": "51",
+    "retstart": "0",
+    "idlist": [
+      "38873704",
+      "41305658",
+      "42451113",
+      "34798337",
+      "35395759",
+      "30208909",
+      "33375712",
+      "38305098",
+      "35228574",
+      "38607808",
+      "40929447",
+      "35162152",
+      "36172927",
+      "38162996",
+      "38045218",
+      "35538937",
+      "22165981",
+      "34222768",
+      "29565308",
+      "32824150",
+      "22348247",
+      "42514318",
+      "41815972",
+      "29412403",
+      "33454748",
+      "27110253",
+      "26829928",
+      "28202639",
+      "34371915",
+      "27752266",
+      "40959649",
+      "42147005",
+      "24745348",
+      "38620620",
+      "33672453",
+      "27278935",
+      "42774044",
+      "37587973",
+      "18289157",
+      "27265847",
+      "28588101",
+      "30186331",
+      "25205169",
+      "38398800",
+      "20955641",
+      "42935874",
+      "34948740",
+      "36553721",
+      "40111365",
+      "28162127",
+      "37637948"
+    ],
+    "translationset": [
+      {
+        "from": "free full text[sb]",
+        "to": "\"loattrfree full text\"[sb]"
+      }
+    ],
+    "querytranslation": "(\"Ecuador\"[MeSH Terms] OR \"Ecuador\"[Title/Abstract] OR \"ecuadorian*\"[Title/Abstract]) AND (\"food access\"[Title/Abstract] OR \"dietary patterns\"[Title/Abstract] OR \"household food\"[Title/Abstract] OR \"food consumption\"[Title/Abstract] OR \"food consumption expenditure\"[Title/Abstract] OR \"dietary intake\"[Title/Abstract]) AND (\"household*\"[Title/Abstract] OR \"socioeconomic*\"[Title/Abstract] OR \"income\"[Title/Abstract] OR \"national survey\"[Title/Abstract]) AND (\"loattrfree full text\"[Filter] AND 2000/01/01:2026/12/09[Date - Publication])"
+  }
+}

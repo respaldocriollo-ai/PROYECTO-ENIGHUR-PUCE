@@ -29,3 +29,28 @@ Se descargaron y verificaron los 12 documentos visibles de la página oficial. L
 ## 2026-12-09 — Revisión de ejemplos de formularios
 
 Se organizaron seis archivos aportados y se verificó que cada copia coincidiera con su original. Se comparó su estructura con la guía del CEISH y el diseño ENIGHUR. [Revisión comparativa](Ejemplos%20de%20formularios%20de%20otro%20proyecto/REVISION.md).
+
+## 2026-12-09 — Biblioteca inicial para el protocolo y marco teórico
+
+Se ejecutaron cinco consultas en PubMed y se estableció una selección dirigida. La biblioteca conserva 15 PDF, 15 XML, referencias, fichas críticas y un índice local. Se identificó un antecedente nacional con ENIGHUR 2024–2025 sobre NOVA y servicios de alimentación. [Biblioteca PubMed](bibliografia-pubmed/README.md) · [Búsqueda](bibliografia-pubmed/BUSQUEDA.md) · [Fichas](bibliografia-pubmed/FICHAS.md).
+
+## 2026-12-09 — Protocolo Word v0.1
+
+Se completó un primer borrador editable sobre el formato Doc. 4.1 del CEISH-PUCE en Vancouver y una copia con citación APA 7. Se conservó el título y la pregunta de la universidad. Ambas versiones incluyen la búsqueda PubMed con cinco ecuaciones, flujo y conteos, y el flujo previsto de la base analítica. Se comprobaron citas, límites de palabras y paginación. Pendientes: tutor, fechas y validación de los indicadores al auditar microdatos.
+
+## 2026-12-09 — Corrección de formato y entrega v0.2
+
+La revisión partió del archivo original del Doc. 4.1 y conservó sus rótulos, políticas de formato, encabezados y pies. Los objetivos específicos comienzan en la misma página que su rótulo. Cada versión tiene siete páginas de cuerpo y dos de anexos en el archivo renderizado. Se verificaron los límites de las cuatro secciones. Se prepararon ambas copias sin datos personales para descarga directa desde GitHub.
+
+## 2026-12-09 — Comprobación documental para depurar ENIGHUR
+
+La guía de uso, sección 7, distingue -1 (no sabe, no responde o no informa) de valores omitidos por flujo o no aplicabilidad. La sintaxis oficial del agregado monetario mantiene faltante cuando todos los componentes de una suma son faltantes. El tabulado 2.1.3 incluye restaurantes y alojamiento juntos y sirve como control de un agregado amplio si se reconstruye con la misma definición. El indicador de gasto fuera del hogar excluirá alojamiento. Quedan pendientes los conteos concretos en los microdatos, los cruces F2/F3 y la matriz Excel. No se excluyeron registros.
+
+## 2026-12-09 — Auditoría descriptiva y matriz de Excel
+
+Se preservaron los ZIP originales del INEC. Se cruzaron 35.398 hogares, se reprodujeron d1 y d11 del tabulado oficial 2.1.3 y se verificó el indicador de compra con las bases integradas y primarias. Se prepararon la matriz, el flujo ejecutado, una maqueta editable y la guía manual. No se excluyeron hogares. [Guía](auditoria-enighur/GUIA_MANUAL.md).
+
+
+## 2026-12-09 — Dudas de presentación, plazo y respaldo
+
+El investigador solicita pausar la edición de formularios hasta aclarar decisiones y respaldar el avance en GitHub. Confirma dos estudiantes, tutor/director aún no asignado, correos personales y ORCID pendientes, autofinanciamiento y meta de presupuesto USD 10.000. Se recomienda no ingresar el monto sin desglose de pagos y aportes en especie. Se propone febrero–mayo de 2027 si la aprobación CEISH llega en enero; el mensaje mencionó febrero, abril, mayo y junio, que no son cuatro meses consecutivos. Se determinó incluir Doc. 3 por la lista general CEISH y justificar en Doc. 4.1 por qué el consentimiento individual no aplica si se confirma el carácter público y desidentificado de ENIGHUR. Se documentó que Doc. 1 y Doc. 3 requieren un investigador principal firmante; elección pendiente. El usuario autorizó desarrollar un objetivo de asociación con gasto fuera del hogar. DEC-0004 sigue pendiente: recoge definiciones recomendadas verificadas en la auditoría, pero no se han ejecutado modelos de asociación. No se modificaron formularios.

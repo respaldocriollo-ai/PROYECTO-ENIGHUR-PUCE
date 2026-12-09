@@ -31,3 +31,8 @@ age -d -i "$env:USERPROFILE\enighur-identidad.agekey" -o ".\recuperado.zip" ".\r
 Comprueba que la copia recuperada abre y contiene el chat y sus adjuntos. La clave privada no se envía por chat ni se sube a GitHub. La pérdida de todas las identidades autorizadas impide recuperar las copias cifradas.
 
 El registro inicial de conversaciones se conserva localmente. Su versión anterior se publicó en claro en el commit `a6e3620`. Retirarla de la versión actual no elimina ese historial ni las copias ya descargadas. Si hay que eliminar o limitar el acceso a versiones anteriores, eso se gestiona por separado.
+
+
+## Respaldo conversacional actualizado
+
+`respaldo-20261209T223024Z-nj3lwIeI.age` es una copia cifrada del registro de proyecto disponible en `investigacion/CONVERSACIONES.md` a esa fecha. Ese registro es una reconstrucción: conserva los mensajes del investigador que están disponibles y resume varias respuestas anteriores; no equivale a una exportación literal de todos los chats. Para incorporar transcripciones exactas de otros chats, el investigador debe exportarlas y entregarlas para su archivo. La reconstrucción no incluye identificadores directos ni secretos. Los datos identificables del equipo permanecen en un archivo cifrado local fuera de Git. Los artículos completos también permanecen fuera de Git por las licencias de redistribución heterogéneas.

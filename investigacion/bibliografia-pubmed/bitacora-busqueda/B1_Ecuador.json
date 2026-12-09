@@ -1,0 +1,43 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "16",
+    "retmax": "16",
+    "retstart": "0",
+    "idlist": [
+      "28614474",
+      "36320205",
+      "40462657",
+      "36912073",
+      "42375986",
+      "30208909",
+      "33471084",
+      "33202737",
+      "33672453",
+      "27618994",
+      "29228946",
+      "31888575",
+      "29880737",
+      "35442949",
+      "40173163",
+      "37234101"
+    ],
+    "translationset": [
+      {
+        "from": "free full text[sb]",
+        "to": "\"loattrfree full text\"[sb]"
+      }
+    ],
+    "querytranslation": "(\"Ecuador\"[MeSH Terms] OR \"Ecuador\"[Title/Abstract] OR \"ecuadorian*\"[Title/Abstract]) AND (\"food-away-from-home\"[Title/Abstract] OR \"food-away-from-home\"[Title/Abstract] OR \"eating out\"[Title/Abstract] OR \"eating away from home\"[Title/Abstract] OR \"meals away from home\"[Title/Abstract] OR \"out-of-home eating\"[Title/Abstract] OR \"food prepared away from home\"[Title/Abstract] OR \"out-of-home food\"[Title/Abstract] OR \"away-from-home food\"[Title/Abstract] OR (\"Fast Foods\"[MeSH Terms] OR \"fast food\"[Title/Abstract] OR \"Fast Foods\"[Title/Abstract] OR \"takeaway\"[Title/Abstract] OR \"takeout\"[Title/Abstract]) OR \"food expenditure\"[Title/Abstract] OR \"food expenditures\"[Title/Abstract] OR \"food purchases\"[Title/Abstract] OR \"food environment\"[Title/Abstract]) AND (\"loattrfree full text\"[Filter] AND 2000/01/01:2026/12/09[Date - Publication])",
+    "warninglist": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"food consumed away from home\"[tiab]"
+      ],
+      "outputmessages": []
+    }
+  }
+}
