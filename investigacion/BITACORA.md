@@ -89,3 +89,8 @@ La skill incorpora una pauta de revisión de autoría, mayúsculas, metadatos, d
 ## 2026-12-10 — Ajuste metodológico del expediente v1.3
 
 Se revisaron las dudas sobre la claridad de los desenlaces, el nivel de detalle de las características del hogar y la elección de software. Se simplificó el texto metodológico principal de ambos protocolos, dejando las reglas técnicas en el plan de análisis. Jamovi se asignó a revisión estructural y exploración; R con `survey`, a estimaciones y modelos finales con el diseño muestral. Se actualizó el Doc. 2 y las instrucciones de la matriz. La hoja de datos permanece vacía y la copia del expediente no contiene la pestaña Auditoría; la matriz de trabajo anterior se conserva. Se renderizaron los documentos editables y se verificaron paginación, límites de palabras, título, pregunta, objetivos, referencias y coherencia del paquete. No se ejecutaron modelos. Índice y ZIP: [expediente v1.3](expediente/v1.3/LEEME.md). DEC-0010 registra la decisión de herramientas.
+
+
+## 2026-12-10 — Guía explicativa para presentación
+
+A petición del investigador se creó una guía complementaria al protocolo en PDF y Word editable. Explica la pregunta, F2/F3, los objetivos y el objetivo añadido, la integración a nivel de hogar, la ruta de análisis, Jamovi/R con diseño muestral, límites de inferencia y una síntesis sugerida para seis diapositivas. Se revisaron los formularios F2/F3 oficiales locales, se renderizó el PDF a cuatro páginas A4 y se inspeccionó el texto y maquetación. La guía y fuente se añadieron al ZIP v1.3; las copias en `/workspace/shared/downloads` coinciden por SHA-256. No se añadieron hallazgos estadísticos ni se ejecutaron modelos.

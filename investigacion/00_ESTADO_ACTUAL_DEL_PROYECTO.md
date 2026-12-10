@@ -13,4 +13,4 @@
 - [Decisiones](DECISIONES.md) · [Bitácora](BITACORA.md) · [Alertas](ALERTAS.md).
 - El registro de conversación se conserva localmente en `CONVERSACIONES.md`, con respaldos cifrados en GitHub. [Instrucciones de recuperación](../respaldos/README.md).
 
-- [ZIP único del expediente v1.3](expediente/v1.3/Expediente_ENIGHUR_PUCE_v1.3_2026-12-10.zip). Los modelos aún no se ejecutaron. El paquete es editable y requiere completar los campos y firmas indicados en su índice antes de remitirlo.
+- [ZIP único del expediente v1.3](expediente/v1.3/Expediente_ENIGHUR_PUCE_v1.3_2026-12-10.zip) (actualizado con la guía explicativa PDF y su fuente Word). [Guía explicativa PDF](expediente/v1.3/Guia_explicativa_ENIGHUR_para_presentacion_2026-12-10.pdf) · [fuente Word editable](expediente/v1.3/Guia_explicativa_ENIGHUR_para_presentacion_2026-12-10.docx). Los modelos aún no se ejecutaron. El paquete es editable y requiere completar los campos y firmas indicados en su índice antes de remitirlo.
