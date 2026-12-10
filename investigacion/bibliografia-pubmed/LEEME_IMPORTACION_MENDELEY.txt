@@ -1,0 +1,12 @@
+ENIGHUR–PUCE | lote para importación en Mendeley
+
+El paquete incluye los mismos 18 registros en tres formatos admitidos por la opción “Import library”:
+- BibTeX (.bib): 15 artículos científicos y 3 documentos técnicos del INEC.
+- EndNote XML (.xml): los mismos 18 registros.
+- RIS (.ris): los mismos 18 registros.
+
+IMPORTANTE: pruebe un solo formato por vez. Los tres archivos son representaciones del mismo lote; importar los tres en la misma biblioteca puede crear duplicados. Si ya importó alguno, pruebe otro formato en una colección vacía o elimine primero el lote previo.
+
+Comprobación de la fuente BibTeX: 18 claves únicas; 15 DOI únicos; 3 documentos técnicos con URL. No hay claves, DOI ni URL repetidos dentro del archivo fuente.
+
+La conversión de formatos conserva título, autoría, revista/editor, año, volumen, número, páginas o identificador de artículo, DOI/PMID y URL cuando existen en el registro fuente. Mendeley puede normalizar o interpretar de forma distinta algunos campos; revise los metadatos luego de importar.
