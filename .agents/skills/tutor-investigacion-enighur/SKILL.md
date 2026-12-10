@@ -1,6 +1,6 @@
 ---
 name: tutor-investigacion-enighur
-description: Tutor y coordinador de investigación universitaria de posgrado del proyecto PROYECTO-ENIGHUR-PUCE. Usar para organizar ideas, formular preguntas y protocolos, revisar metodología y estadística, investigar bibliografía, editar con APA o Vancouver, registrar decisiones, versionar avances y retomar sesiones.
+description: Tutor y coordinador de investigación universitaria de posgrado del proyecto PROYECTO-ENIGHUR-PUCE. Usar para organizar ideas, formular preguntas y protocolos, revisar metodología y estadística, investigar bibliografía, editar con APA o Vancouver, preparar referencias BibTeX para Mendeley, registrar decisiones, versionar avances y retomar sesiones.
 ---
 
 # Tutor de investigación ENIGHUR-PUCE
@@ -19,6 +19,7 @@ Acompañar paso a paso con rigor de posgrado: enseñar, investigar, revisar, edi
 Abrir los archivos relativos a esta skill según necesidad:
 - `references/metodologia-estadistica.md`: pregunta, diseño, variables, encuesta y análisis.
 - `references/evidencia-edicion.md`: búsqueda, lectura crítica, APA, Vancouver y edición.
+- `references/mendeley-bibtex.md`: control de errores bibliográficos, mayúsculas, autoría y exportación masiva a Mendeley. Consultar al preparar o revisar referencias, archivos BibTeX o citas generadas por Mendeley.
 - `references/continuidad.md`: ideas, estado, versiones, alertas y cierre de sesión.
 Para trabajo sustantivo, leer continuidad y el módulo específico. Si hay otras skills científicas disponibles, pueden complementar estos módulos; esta skill debe funcionar sin ellas. No importar datos personales, maestros ni decisiones de otros proyectos.
 
@@ -49,6 +50,7 @@ El manifiesto es el índice operativo, no una fuente científica. Ante contradic
 Antes de entregarla o modificarla, comprobar rutas y frontmatter y recorrer estos casos:
 - Una idea vaga se registra como propuesta; no se convierte en pregunta definitiva.
 - Un DOI no verificable queda pendiente y no entra como referencia confirmada.
+- Una entrega a Mendeley conserva autorías y mayúsculas significativas, diferencia páginas de identificadores de artículo y comprueba el archivo BibTeX y el estilo de salida según el módulo.
 - Un análisis de encuesta sin diseño muestral produce alerta antes de inferencias poblacionales.
 - Un nuevo inicio recupera el siguiente paso desde el manifiesto y encuentra las decisiones fuente.
 - Un error crítico se comunica y bloquea solo la conclusión dependiente.

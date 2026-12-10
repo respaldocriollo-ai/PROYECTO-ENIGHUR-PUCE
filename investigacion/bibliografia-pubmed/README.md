@@ -5,7 +5,8 @@ Selección dirigida de 15 artículos con texto completo gratuito, verificada el 
 - [Texto listo para el protocolo y nota para el anexo](TEXTO_PARA_PROTOCOLO.md).
 - [Búsqueda reproducible](BUSQUEDA.md) con las cinco ecuaciones, conteos y archivos originales.
 - [Fichas de lectura](FICHAS.md) con diseño, hallazgos, usos, límites y secciones de cada fuente.
-- [Referencias Vancouver](REFERENCIAS.md) y [archivo RIS](referencias.ris) para Zotero o Mendeley.
+- [BibTeX para Mendeley](Referencias_ENIGHUR_PUCE_v1.0_2026-12-09.bib) con las 18 fuentes del protocolo. [Pasos de importación y revisión](MENDELEY.md).
+- [Referencias Vancouver](REFERENCIAS.md) y [archivo RIS de los 15 artículos](referencias.ris).
 - [Inventario por artículo](inventario.csv) y [registro de archivos y huellas SHA-256](archivos.csv).
 
 ## Índice de texto completo

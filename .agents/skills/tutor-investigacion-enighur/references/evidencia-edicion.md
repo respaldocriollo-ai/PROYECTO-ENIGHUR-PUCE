@@ -13,6 +13,8 @@ Confirmar el estilo exigido, edición/variante y rúbrica. Registrar la fuente n
 - Vancouver: comprobar numeración según primera aparición, reutilización del número, orden bibliográfico y variante institucional; revisar también citas en tablas y leyendas.
 - En ambos: verificar metadatos y que la fuente respalde la afirmación concreta. No inventar páginas, fechas ni DOI. Marcar metadatos faltantes como pendientes.
 
+Al preparar una biblioteca de Mendeley o entregar un `.bib`, aplicar [Mendeley y BibTeX](mendeley-bibtex.md). Revisar por separado los metadatos de la ficha y la bibliografía que genera el estilo elegido. Conservar todas las autorías, revisar los títulos en el idioma y la versión citados y comprobar la correspondencia entre Word y las fichas.
+
 ## Edición académica
 Conservar significado y voz del autor, distinguir corrección de estilo de cambio metodológico. Evitar plagio y paráfrasis que oculten la procedencia. No añadir afirmaciones sustantivas sin soporte. Revisar estructura argumental, consistencia terminológica, unidades y correspondencia entre tablas, resultados y conclusiones.
 

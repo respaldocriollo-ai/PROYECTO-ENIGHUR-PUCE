@@ -19,3 +19,8 @@ Consulta y descarga del 2026-12-09. [Página oficial](https://puceapex.puce.edu.
 ## FUE-0003 — Búsqueda dirigida en PubMed
 
 2026-12-09. Cinco ecuaciones, 952 coincidencias, 869 PMID únicos y 15 artículos seleccionados con PDF y JATS completos. Se verificaron títulos, DOI y acceso. [Biblioteca PubMed](bibliografia-pubmed/README.md) · [Búsqueda](bibliografia-pubmed/BUSQUEDA.md) · [Fichas](bibliografia-pubmed/FICHAS.md).
+
+
+## FUE-0004 — Mendeley y control bibliográfico
+
+2026-12-09. Se consultaron en línea la [guía oficial de importación de Mendeley](https://static.mendeley.com/md-stitch/releases/live/02-adding-references.e005845c.html), los [ejemplos NLM](https://www.nlm.nih.gov/bsd/uniform_requirements.html), la [guía APA 7 de CSUDH](https://libguides.csudh.edu/citation/apa-7), el [texto completo de Ivey y Crum](https://pmc.ncbi.nlm.nih.gov/articles/PMC6013135/) y el [resumen institucional de Kratochvíl](https://www.muni.cz/en/research/publications/1370817). Se usaron para identificar errores de extracción, capitalización y salida bibliográfica. Los estudios no miden la frecuencia actual de esos errores. [Pauta de la skill](../.agents/skills/tutor-investigacion-enighur/references/mendeley-bibtex.md).

@@ -79,3 +79,8 @@ El equipo confirmó el plazo de 30 días en los dos avisos del Doc. 3. En el Doc
 ## 2026-12-09 — Matriz con hoja para jamovi
 
 Se agregó Base para jamovi a la [matriz v1.1](expediente/v1.2/Matriz_ENIGHUR_v1.1_2026-12-09.xlsx), con 32 columnas en la primera fila y una fila prevista por hogar. Se añadieron indicaciones de tipos en los encabezados y pasos de exportación en Inicio. La hoja nueva no contiene observaciones. Se verificó la coincidencia de columnas con Plantilla hogares, la lectura del archivo y la integración en el [expediente v1.2](expediente/v1.2/LEEME.md). El plan conserva los pesos, estratos y unidades primarias para incorporar el diseño con R.
+
+
+## 2026-12-09 — Control de Mendeley y biblioteca BibTeX
+
+La skill incorpora una pauta de revisión de autoría, mayúsculas, metadatos, duplicados, importación por lotes y comprobación del estilo. La [biblioteca BibTeX](bibliografia-pubmed/Referencias_ENIGHUR_PUCE_v1.0_2026-12-09.bib) contiene las 18 referencias de los protocolos. Se verificaron los 15 DOI, las 3 URL del INEC, las 67 posiciones de autoría y el orden Vancouver. Pandoc leyó el archivo y generó muestras para comprobar grafías y formato. La prueba de importación en Mendeley Reference Manager se realizará al cargar el lote. [Guía y hallazgos de la revisión](bibliografia-pubmed/MENDELEY.md).
