@@ -48,3 +48,8 @@ La copia conversacional más reciente, con las instrucciones registradas el 2026
 
 
 La copia final con la confirmación de roles, adopción de DEC-0004 y verificación de publicación se encuentra en `respaldo-20261209T224720Z-YJ1bdTFE.age`.
+
+
+## Expediente editable v1.0
+
+`Expediente_ENIGHUR_PUCE_v1.0_2026-12-09.zip.age` contiene los archivos editables de la versión v1.0. Los Docs. 1, 2 y 3 incluyen los campos de identificación y contacto disponibles. Sigue los pasos de descifrado anteriores y guarda el resultado con extensión `.zip`. El expediente público y sus notas se encuentran en [investigacion/expediente/v1.0](../investigacion/expediente/v1.0/LEEME.md).

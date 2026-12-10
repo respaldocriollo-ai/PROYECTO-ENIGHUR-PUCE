@@ -34,3 +34,12 @@
 ## DEC-0007 — Asociación con el gasto fuera del hogar
 
 2026-12-09. Confirmada por el investigador: añadir un objetivo específico que analice la asociación entre características del hogar y gasto mensual fuera del hogar, manteniendo el título y la pregunta institucionales. Texto, covariables y método de encuesta compleja se terminarán de definir antes de actualizar el protocolo.
+
+
+## DEC-0008 — Presupuesto, calendario y entregables de v1.0
+
+2026-12-09. El investigador aprobó el presupuesto autofinanciado de USD 9.970 como costo económico estimado y la dedicación por igual de 225 h a USD 21/h. El trabajo se valoriza como aporte propio. El uso proporcional de equipos, internet y electricidad, y servicios de almacenamiento, respaldo y cómputo se estima en USD 300, USD 120 y USD 100. Febrero–mayo de 2027 se mantiene si la aprobación llega en enero. Las horas por entregable suman 100, 165, 105 y 80. [Expediente v1.0](expediente/v1.0/LEEME.md).
+
+### Implementación de DEC-0004 y DEC-0007
+
+2026-12-09. Las dos definiciones y el objetivo específico de asociación con gasto se incorporaron al Doc. 4.1, el cronograma, la matriz Excel y el plan. Se preespecificaron los quintiles a partir de deciles nacionales, el modelo lineal para diferencias ajustadas de gasto y el modelo de Poisson con varianza de encuesta para razones de prevalencia ajustadas. Son decisiones del plan de trabajo que podrán revisarse antes de la ejecución, con registro de cambios.

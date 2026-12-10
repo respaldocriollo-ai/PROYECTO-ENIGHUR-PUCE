@@ -64,3 +64,8 @@ El investigador confirmó que será el investigador principal formal y designó 
 ### Verificación de respaldos — 2026-12-09
 
 Los archivos `respaldos/equipo-ceish-2026-12-09.md.age` y el respaldo conversacional de esta sesión se publicaron cifrados en GitHub, rama `main`, commit `447c50c`. Se descargaron las dos copias remotas y se verificó coincidencia SHA-256 con los archivos locales. El registro conversacional es reconstruido, no una exportación literal. No se editaron formularios ni presupuesto.
+
+
+## 2026-12-09 — Expediente integral v1.0
+
+Se completó el [expediente editable](expediente/v1.0/LEEME.md) en las plantillas oficiales. Incluye protocolos Vancouver y APA 7, Docs. 1, 2, 3 y 6, anexos de presupuesto y plan, y matriz Excel. El costo económico de USD 9.970 y las 450 horas coinciden en los documentos. Se confirmó que ambos protocolos conservan el título y la pregunta, integran DEC-0004, están dentro de los límites de palabras y ocupan siete páginas de cuerpo. Se dejaron disponibles dos paquetes, uno sin datos de contacto y otro cifrado con esos campos. Los modelos no se ajustaron en esta fase.
