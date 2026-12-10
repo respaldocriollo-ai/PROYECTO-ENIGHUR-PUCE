@@ -53,3 +53,8 @@ La copia final con la confirmación de roles, adopción de DEC-0004 y verificaci
 ## Expediente editable v1.0
 
 `Expediente_ENIGHUR_PUCE_v1.0_2026-12-09.zip.age` contiene los archivos editables de la versión v1.0. Los Docs. 1, 2 y 3 incluyen los campos de identificación y contacto disponibles. Sigue los pasos de descifrado anteriores y guarda el resultado con extensión `.zip`. El expediente público y sus notas se encuentran en [investigacion/expediente/v1.0](../investigacion/expediente/v1.0/LEEME.md).
+
+
+## Expediente editable v1.1
+
+`Expediente_ENIGHUR_PUCE_v1.1_2026-12-09.zip.age` contiene el expediente revisado, incluido el Doc. 3 corregido en los dos plazos. Sigue los pasos de descifrado de esta guía y guarda el resultado con extensión `.zip`. Consulta el [índice de v1.1](../investigacion/expediente/v1.1/LEEME.md).

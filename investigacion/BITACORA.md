@@ -69,3 +69,8 @@ Los archivos `respaldos/equipo-ceish-2026-12-09.md.age` y el respaldo conversaci
 ## 2026-12-09 — Expediente integral v1.0
 
 Se completó el [expediente editable](expediente/v1.0/LEEME.md) en las plantillas oficiales. Incluye protocolos Vancouver y APA 7, Docs. 1, 2, 3 y 6, anexos de presupuesto y plan, y matriz Excel. El costo económico de USD 9.970 y las 450 horas coinciden en los documentos. Se confirmó que ambos protocolos conservan el título y la pregunta, integran DEC-0004, están dentro de los límites de palabras y ocupan siete páginas de cuerpo. Se dejaron disponibles dos paquetes, uno sin datos de contacto y otro cifrado con esos campos. Los modelos no se ajustaron en esta fase.
+
+
+## 2026-12-09 — Revisión del expediente v1.1
+
+El equipo confirmó el plazo de 30 días en los dos avisos del Doc. 3. En el Doc. 2 se marcó que el asistente técnico no aplica y se dejó pendiente la sede de ejecución, que es un campo distinto de la cobertura nacional de la ENIGHUR según la guía CEISH. Se renderizaron los ocho documentos, comprobaron las plantillas y revisaron palabras, paginación, citas, objetivos, presupuesto, horas y cálculos de hoja ficticia. El [índice v1.1](expediente/v1.1/LEEME.md) incluye los resultados y los pendientes para el envío.

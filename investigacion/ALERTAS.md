@@ -30,3 +30,12 @@ El [expediente](expediente/v1.0/LEEME.md) incorpora el objetivo de asociación c
 ## ALT-0003 — Plazo escrito en la plantilla oficial del Doc. 3
 
 2026-12-09. El formulario oficial dice «veinte (30) días» para notificar inicio y cierre. Se conservó la redacción institucional y se señaló la discrepancia en el índice del expediente para aclararla antes de firmar.
+
+
+### Cierre de ALT-0003 — 2026-12-09
+
+El investigador confirmó el plazo de treinta días. Se corrigieron ambos avisos en el Doc. 3 de v1.1 y se verificaron el Word y su renderización. Se conserva la plantilla oficial descargada como fuente.
+
+## ALT-0004 — Sede de ejecución en el Doc. 2
+
+2026-12-09. La guía del CEISH define ese campo por lugar de ejecución, mientras que la versión v1.0 trasladó la cobertura nacional de la encuesta. En v1.1 se corrigió esa interpretación y se dejó la sede por confirmar. El estudio consiste en análisis secundario sin movilización de campo. Cerrar al registrar la sede confirmada por el equipo.

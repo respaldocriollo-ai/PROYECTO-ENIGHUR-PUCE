@@ -43,3 +43,8 @@
 ### Implementación de DEC-0004 y DEC-0007
 
 2026-12-09. Las dos definiciones y el objetivo específico de asociación con gasto se incorporaron al Doc. 4.1, el cronograma, la matriz Excel y el plan. Se preespecificaron los quintiles a partir de deciles nacionales, el modelo lineal para diferencias ajustadas de gasto y el modelo de Poisson con varianza de encuesta para razones de prevalencia ajustadas. Son decisiones del plan de trabajo que podrán revisarse antes de la ejecución, con registro de cambios.
+
+
+## DEC-0009 — Plazo de notificación del Doc. 3
+
+2026-12-09. El investigador confirmó treinta (30) días tanto para notificar el inicio con el acta como para notificar la culminación con el informe final. La redacción se corrigió en la versión v1.1 del expediente, incluida la copia cifrada. Los 30 días corresponden a los dos avisos al comité.
