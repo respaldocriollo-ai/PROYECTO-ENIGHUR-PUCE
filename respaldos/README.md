@@ -58,3 +58,8 @@ La copia final con la confirmación de roles, adopción de DEC-0004 y verificaci
 ## Expediente editable v1.1
 
 `Expediente_ENIGHUR_PUCE_v1.1_2026-12-09.zip.age` contiene el expediente revisado, incluido el Doc. 3 corregido en los dos plazos. Sigue los pasos de descifrado de esta guía y guarda el resultado con extensión `.zip`. Consulta el [índice de v1.1](../investigacion/expediente/v1.1/LEEME.md).
+
+
+## Expediente editable v1.2
+
+`Expediente_ENIGHUR_PUCE_v1.2_2026-12-09.zip.age` contiene la matriz con la hoja Base para jamovi y los Docs. 1, 2 y 3 con sus campos de identificación y contacto. Guarda el resultado descifrado con extensión `.zip`. Consulta el [índice de v1.2](../investigacion/expediente/v1.2/LEEME.md).

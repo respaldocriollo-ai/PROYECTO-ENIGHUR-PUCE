@@ -74,3 +74,8 @@ Se completó el [expediente editable](expediente/v1.0/LEEME.md) en las plantilla
 ## 2026-12-09 — Revisión del expediente v1.1
 
 El equipo confirmó el plazo de 30 días en los dos avisos del Doc. 3. En el Doc. 2 se marcó que el asistente técnico no aplica y se dejó pendiente la sede de ejecución, que es un campo distinto de la cobertura nacional de la ENIGHUR según la guía CEISH. Se renderizaron los ocho documentos, comprobaron las plantillas y revisaron palabras, paginación, citas, objetivos, presupuesto, horas y cálculos de hoja ficticia. El [índice v1.1](expediente/v1.1/LEEME.md) incluye los resultados y los pendientes para el envío.
+
+
+## 2026-12-09 — Matriz con hoja para jamovi
+
+Se agregó Base para jamovi a la [matriz v1.1](expediente/v1.2/Matriz_ENIGHUR_v1.1_2026-12-09.xlsx), con 32 columnas en la primera fila y una fila prevista por hogar. Se añadieron indicaciones de tipos en los encabezados y pasos de exportación en Inicio. La hoja nueva no contiene observaciones. Se verificó la coincidencia de columnas con Plantilla hogares, la lectura del archivo y la integración en el [expediente v1.2](expediente/v1.2/LEEME.md). El plan conserva los pesos, estratos y unidades primarias para incorporar el diseño con R.
