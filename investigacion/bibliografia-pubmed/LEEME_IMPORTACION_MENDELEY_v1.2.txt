@@ -1,0 +1,9 @@
+ENIGHUR–PUCE | importación de referencias en Mendeley | revisión v1.2
+
+El ZIP contiene las mismas 18 referencias en los tres formatos que muestra Mendeley: BibTeX (.bib), EndNote XML (.xml) y RIS (.ris). Son 15 artículos científicos y 3 documentos institucionales del INEC.
+
+PASOS: 1) Descargue y extraiga este ZIP en su computador. 2) En Mendeley Reference Manager vaya a + Add new > Import library y seleccione UN SOLO archivo extraído (.bib, .xml o .ris). No seleccione el ZIP en el importador ni importe los tres formatos a la vez.
+
+REVISIONES: el BibTeX se simplificó a campos bibliográficos usuales y codifica los acentos con macros BibTeX tradicionales. Se retiraron campos auxiliares PMID/EID/fecha de consulta. El RIS y EndNote XML contienen los autores en orden apellido, nombre; se verificaron todos los registros, incluyendo Meneses Quelal, Lozada-Urbano y Maître d’Hôtel. La entrada institucional se marca con coma final para preservarla como autor colectivo.
+
+VALIDACIÓN: 18 entradas y claves únicas; 15 DOI únicos; prueba de sintaxis BibTeX clásica (BibTeX 0.99d) y lectura independiente con Pandoc; 18 registros en cada RIS/XML; XML bien formado; títulos y autorías comparados entre formatos. Esta revisión estructural no sustituye una importación de prueba en su cuenta de Mendeley.
