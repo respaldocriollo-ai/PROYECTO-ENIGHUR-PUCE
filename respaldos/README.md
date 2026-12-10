@@ -63,3 +63,9 @@ La copia final con la confirmación de roles, adopción de DEC-0004 y verificaci
 ## Expediente editable v1.2
 
 `Expediente_ENIGHUR_PUCE_v1.2_2026-12-09.zip.age` contiene la matriz con la hoja Base para jamovi y los Docs. 1, 2 y 3 con sus campos de identificación y contacto. Guarda el resultado descifrado con extensión `.zip`. Consulta el [índice de v1.2](../investigacion/expediente/v1.2/LEEME.md).
+
+La actualización del registro de conversación con CONV-0028 se cifró el 2026-12-10 en `respaldo-20261210T180419Z-fpKPbBnb.age`. El archivo es un respaldo cifrado del registro de trabajo disponible; conserva los mensajes incorporados y resúmenes, no representa una exportación literal de todos los chats.
+
+## Expediente editable v1.3
+
+`../investigacion/expediente/v1.3/Expediente_ENIGHUR_PUCE_v1.3_2026-12-10.zip` contiene el paquete editable actualizado sin campos personales completados. El ZIP se publica directamente para descarga porque no incluye las identificaciones ni teléfonos del equipo. Consulta [el índice v1.3](../investigacion/expediente/v1.3/LEEME.md). Los modelos aún no han sido ejecutados.

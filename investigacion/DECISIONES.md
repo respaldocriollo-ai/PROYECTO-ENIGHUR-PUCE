@@ -48,3 +48,8 @@
 ## DEC-0009 — Plazo de notificación del Doc. 3
 
 2026-12-09. El investigador confirmó treinta (30) días tanto para notificar el inicio con el acta como para notificar la culminación con el informe final. La redacción se corrigió en la versión v1.1 del expediente, incluida la copia cifrada. Los 30 días corresponden a los dos avisos al comité.
+
+
+## DEC-0010 — Uso complementario de Jamovi y R
+
+2026-12-10. Confirmada para el protocolo v1.3. Jamovi se utilizará para revisar la estructura y los tipos de variables, explorar consistencia y preparar tablas y gráficos descriptivos. R, con el paquete `survey`, se utilizará para las estimaciones y modelos finales que deben respetar pesos, estratos y unidades primarias de muestreo de ENIGHUR. Los resultados exploratorios de Jamovi no se presentarán como inferencia nacional ponderada. Las decisiones operativas detalladas se mantienen en el anexo del plan; aún no se han ejecutado los modelos con datos analíticos.

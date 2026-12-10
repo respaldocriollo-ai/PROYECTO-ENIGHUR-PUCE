@@ -84,3 +84,8 @@ Se agregó Base para jamovi a la [matriz v1.1](expediente/v1.2/Matriz_ENIGHUR_v1
 ## 2026-12-09 — Control de Mendeley y biblioteca BibTeX
 
 La skill incorpora una pauta de revisión de autoría, mayúsculas, metadatos, duplicados, importación por lotes y comprobación del estilo. La [biblioteca BibTeX](bibliografia-pubmed/Referencias_ENIGHUR_PUCE_v1.0_2026-12-09.bib) contiene las 18 referencias de los protocolos. Se verificaron los 15 DOI, las 3 URL del INEC, las 67 posiciones de autoría y el orden Vancouver. Pandoc leyó el archivo y generó muestras para comprobar grafías y formato. La prueba de importación en Mendeley Reference Manager se realizará al cargar el lote. [Guía y hallazgos de la revisión](bibliografia-pubmed/MENDELEY.md).
+
+
+## 2026-12-10 — Ajuste metodológico del expediente v1.3
+
+Se revisaron las dudas sobre la claridad de los desenlaces, el nivel de detalle de las características del hogar y la elección de software. Se simplificó el texto metodológico principal de ambos protocolos, dejando las reglas técnicas en el plan de análisis. Jamovi se asignó a revisión estructural y exploración; R con `survey`, a estimaciones y modelos finales con el diseño muestral. Se actualizó el Doc. 2 y las instrucciones de la matriz. La hoja de datos permanece vacía y la copia del expediente no contiene la pestaña Auditoría; la matriz de trabajo anterior se conserva. Se renderizaron los documentos editables y se verificaron paginación, límites de palabras, título, pregunta, objetivos, referencias y coherencia del paquete. No se ejecutaron modelos. Índice y ZIP: [expediente v1.3](expediente/v1.3/LEEME.md). DEC-0010 registra la decisión de herramientas.
