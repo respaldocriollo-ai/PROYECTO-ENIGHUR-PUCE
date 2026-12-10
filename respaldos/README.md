@@ -71,3 +71,5 @@ La actualización del registro de conversación con CONV-0028 se cifró el 2026-
 `../investigacion/expediente/v1.3/Expediente_ENIGHUR_PUCE_v1.3_2026-12-10.zip` contiene el paquete editable actualizado sin campos personales completados. El ZIP se publica directamente para descarga porque no incluye las identificaciones ni teléfonos del equipo. Consulta [el índice v1.3](../investigacion/expediente/v1.3/LEEME.md). Los modelos aún no han sido ejecutados.
 
 La actualización de CONV-0029, que registra la solicitud y la creación de la guía explicativa para presentación, quedó cifrada el 2026-12-10 en `respaldo-20261210T210252Z-tgJTFmxm.age`.
+
+El registro cifrado de CONV-0030, relativo a la selección y reseña de artículos principales, se guardó el 2026-12-10 como `respaldo-20261210T211122Z-7fhdhh98.age`. La guía en claro no contiene datos identificables del equipo.

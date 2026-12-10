@@ -13,7 +13,7 @@ Paquete editable para revisión del equipo y tutor. Los documentos institucional
 - `Anexo_Presupuesto_v1.0_2026-12-09.docx`
 - `Anexo_Plan_de_analisis_v1.1_2026-12-10.docx`: reglas detalladas, código, diseño y modelos reproducibles.
 - `Matriz_ENIGHUR_v1.2_2026-12-10.xlsx`: hojas de instrucciones, diccionario, reglas, ejemplo ficticio y base vacía para revisar en Jamovi y exportar a R. Esta copia no incluye la pestaña Auditoría; la matriz interna v1.1 con esa pestaña se conserva aparte.
-- `Guia_explicativa_ENIGHUR_para_presentacion_2026-12-10.pdf` y `.docx`: explicación didáctica de la pregunta, los objetivos, F2/F3, integración de datos, diseño muestral, herramientas y límites; incluye una síntesis para 6 diapositivas y un prompt reutilizable.
+- `Guia_explicativa_ENIGHUR_para_presentacion_v1.1_2026-12-10.pdf` y `.docx`: guía didáctica revisada de la pregunta, los objetivos, F2/F3, integración de datos, diseño muestral, herramientas y límites; incluye una síntesis para 6 diapositivas, un prompt reutilizable y reseñas breves de los artículos más relevantes. Distingue el antecedente empírico ecuatoriano (Meneses) del apoyo metodológico para integración hogar/persona (Fiedler y Yadav), y aclara que ninguno valida por sí solo el estudio.
 
 ## División de herramientas
 

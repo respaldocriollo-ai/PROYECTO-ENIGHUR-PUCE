@@ -94,3 +94,8 @@ Se revisaron las dudas sobre la claridad de los desenlaces, el nivel de detalle 
 ## 2026-12-10 — Guía explicativa para presentación
 
 A petición del investigador se creó una guía complementaria al protocolo en PDF y Word editable. Explica la pregunta, F2/F3, los objetivos y el objetivo añadido, la integración a nivel de hogar, la ruta de análisis, Jamovi/R con diseño muestral, límites de inferencia y una síntesis sugerida para seis diapositivas. Se revisaron los formularios F2/F3 oficiales locales, se renderizó el PDF a cuatro páginas A4 y se inspeccionó el texto y maquetación. La guía y fuente se añadieron al ZIP v1.3; las copias en `/workspace/shared/downloads` coinciden por SHA-256. No se añadieron hallazgos estadísticos ni se ejecutaron modelos.
+
+
+## 2026-12-10 — Reseña de artículos principales
+
+Se amplió la guía para presentación con seis reseñas breves de antecedentes relevantes. Se diferenció el artículo de Meneses Quelal (misma ENIGHUR, antecedente empírico ecuatoriano) del de Fiedler y Yadav (referente metodológico sobre integración de medidas de hogar y persona). Se añadieron comparadores de Perú y Brasil y trabajos sobre módulos y categorías. Se especifica que ninguno valida por sí solo los indicadores ni el estudio actual. La guía revisada v1.1 se conserva con Word y PDF en el [expediente v1.3](expediente/v1.3/LEEME.md), dentro del ZIP actualizado.
