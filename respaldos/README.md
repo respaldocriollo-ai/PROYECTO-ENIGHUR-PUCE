@@ -77,3 +77,5 @@ El registro cifrado de CONV-0030, relativo a la selección y reseña de artícul
 El registro de conversaciones actualizado hasta CONV-0031 se cifró el 2026-12-10 en `respaldo-20261210T211724Z-6xYhkNvd.age`. Es el registro de trabajo disponible, con mensajes del investigador y resúmenes de respuestas anteriores; no es una exportación literal de todas las conversaciones históricas.
 
 El registro cifrado actualizado hasta CONV-0032 se generó el 2026-12-10 como `respaldo-20261210T211902Z-3ihDJwSK.age`. El archivo Markdown de trabajo permanece fuera de Git; la copia versionada en GitHub es el ciphertext.
+
+La conversación sobre preguntas para la profesora quedó incorporada hasta CONV-0033 en el respaldo cifrado `respaldo-20261210T213817Z-OHLVdm26.age`.
