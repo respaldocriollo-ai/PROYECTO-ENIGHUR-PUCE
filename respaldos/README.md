@@ -73,3 +73,5 @@ La actualización del registro de conversación con CONV-0028 se cifró el 2026-
 La actualización de CONV-0029, que registra la solicitud y la creación de la guía explicativa para presentación, quedó cifrada el 2026-12-10 en `respaldo-20261210T210252Z-tgJTFmxm.age`.
 
 El registro cifrado de CONV-0030, relativo a la selección y reseña de artículos principales, se guardó el 2026-12-10 como `respaldo-20261210T211122Z-7fhdhh98.age`. La guía en claro no contiene datos identificables del equipo.
+
+El registro de conversaciones actualizado hasta CONV-0031 se cifró el 2026-12-10 en `respaldo-20261210T211724Z-6xYhkNvd.age`. Es el registro de trabajo disponible, con mensajes del investigador y resúmenes de respuestas anteriores; no es una exportación literal de todas las conversaciones históricas.
