@@ -1,0 +1,15 @@
+# Revisión del plan de titulación v1.2
+
+| Sección | Hallazgo y ajuste |
+| --- | --- |
+| Personal y firmas | La versión anterior repetía a la doctora como metodóloga. El formulario completo conserva de la plantilla sus datos de identificación, formación, afiliación y contacto, en una sola fila de tutora y directora de tesis. El bloque de firmas recoge ese cargo y los dos investigadores. |
+| Problema y justificación | La síntesis anterior redujo la evidencia que justificaba las decisiones. Se recuperaron el contexto local de Esmeraldas, el antecedente ecuatoriano de Meneses Quelal y las comparaciones internacionales. La pregunta institucional cierra el problema. La justificación explica destinatarios, usos previstos y los datos adicionales que requeriría estudiar la oferta de establecimientos. |
+| Objetivos e hipótesis | Se conservaron los cinco objetivos. La hipótesis anterior reunía dos desenlaces y dos factores en una sola frase. La propuesta v1.2 distingue el gasto mensual medio de la proporción de compra y, para cada desenlace, plantea un contraste conjunto entre quintiles tras el ajuste. Las hipótesis son no direccionales y se propone el quintil como factor principal para estos dos contrastes. |
+| a) a d) | Se distinguen diseño, fechas, población y establecimientos. Las 41.184 viviendas son el tamaño previsto de la encuesta. Los 35.398 hogares y 117.758 personas corresponden a los archivos. El tamaño analítico se reportará para cada indicador. |
+| e) Selección | Se separaron inclusión y exclusión. La elegibilidad se decide por indicador. Se mantienen los ceros válidos de gasto, se documentan faltantes y duplicados sin resolver y se aplica la ausencia de quintil solo a análisis que lo requieren. Para compra se comprueba la información de los módulos aplicables antes de asignar un cero. |
+| f) Medición | Se retuvieron la identificación oficial por códigos y la revisión de descripciones que indicó la tutora. Se precisaron el denominador del gasto, el registro monetario en F2 y F3, los tipos de compra y las variables del hogar y de la encuesta. |
+| g) y h) | Cada objetivo tiene un método. El modelo principal de gasto incluye ceros válidos. El análisis del logaritmo de gasto se describe como complementario entre hogares con gasto positivo. Se conserva jamovi para exploración y R con survey para estimaciones que incorporan el diseño. |
+| Ética, género y consentimiento | Se conservan cuatro principios bioéticos, el análisis de la variable sexo y el consentimiento individual como no aplicable. |
+| Referencias | Se recuperaron las 18 fuentes de la versión Vancouver del protocolo, 15 artículos y 3 documentos del INEC. Cada una se cita en el texto según su aporte. Se renumeraron conforme al orden de primera aparición. |
+
+Se mantuvo la plantilla original del plan, con sus membretes, tablas y configuración de la hoja. El Word se revisó en su renderizado de seis páginas. Quedan pendientes la confirmación de los campos académicos de los investigadores, los correos personales pendientes, la fecha de presentación, la revisión de la tutora y las firmas.

@@ -17,3 +17,11 @@ El formulario corregido conserva el membrete, las marcas de fondo, la configurac
 
 - [Word de revisión descargable como ZIP](descargas/Plan_inicial_ENIGHUR_PUCE_v1.1_revision.zip)
 - [Formulario completo cifrado](../../respaldos/Plan_inicial_ENIGHUR_PUCE_v1.1.zip.age)
+
+## Versión vigente 1.2
+
+La revisión amplía el problema y la justificación, recupera las 18 referencias y organiza el método en ocho apartados. Se mantiene una sola función para la Dra. Tello como tutora y directora. El formulario completo reproduce los datos que ya constaban en la plantilla.
+
+- [Descarga directa del Word de revisión en ZIP](descargas/Plan_inicial_ENIGHUR_PUCE_v1.2_revision.zip)
+- [Formulario completo cifrado](../../respaldos/Plan_inicial_ENIGHUR_PUCE_v1.2.zip.age)
+- [Revisión detallada por sección](REVISION_v1.2.md)

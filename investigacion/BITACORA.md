@@ -103,3 +103,7 @@ Se amplió la guía para presentación con seis reseñas breves de antecedentes 
 ## Corrección del formato del plan de titulación
 
 Se completó la plantilla original sin rehacer su composición. Se compararon los componentes del Word y se comprobó que cabeceras, pie, gráficos y estilos mantienen los archivos originales. Se preparó la versión 1.1 para descarga como ZIP y una copia completa cifrada. [Descargas y alcance](titulacion/README.md).
+
+## Revisión académica del plan de titulación v1.2
+
+Se recuperaron los datos de la tutora de la plantilla, se retiró la fila de metodóloga y se revisaron problema, justificación, hipótesis, criterios y análisis por objetivo. Las 18 fuentes quedaron en orden de primera aparición. Se comprobó el ZIP, el membrete y la paginación A4 de seis páginas. [Detalle por sección](titulacion/REVISION_v1.2.md).
