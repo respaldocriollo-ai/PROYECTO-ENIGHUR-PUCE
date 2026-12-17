@@ -53,3 +53,7 @@
 ## DEC-0010 — Uso complementario de Jamovi y R
 
 2026-12-10. Confirmada para el protocolo v1.3. Jamovi se utilizará para revisar la estructura y los tipos de variables, explorar consistencia y preparar tablas y gráficos descriptivos. R, con el paquete `survey`, se utilizará para las estimaciones y modelos finales que deben respetar pesos, estratos y unidades primarias de muestreo de ENIGHUR. Los resultados exploratorios de Jamovi no se presentarán como inferencia nacional ponderada. Las decisiones operativas detalladas se mantienen en el anexo del plan; aún no se han ejecutado los modelos con datos analíticos.
+
+## DEC-0011 — Presentación del tema a Titulación
+
+Por indicación de la Dra. Tello en clase y confirmación del equipo, el entregable vigente es el plan inicial en el formato único de Titulación, con ambos estudiantes y la Dra. Tello en la dirección. Se adopta enero–junio de 2027 como periodo de ejecución. El cronograma detallado se preparará si lo solicita la unidad. La confirmación administrativa del tema y la dirección queda pendiente. Véase [aplicación de las observaciones](titulacion/README.md).

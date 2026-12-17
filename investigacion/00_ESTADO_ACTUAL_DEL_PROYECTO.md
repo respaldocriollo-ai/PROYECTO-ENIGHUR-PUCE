@@ -1,5 +1,9 @@
 # Estado actual del proyecto
 
+**Vigente.** [Plan inicial para la Unidad de Titulación](titulacion/README.md). Equipo de dos investigadores bajo la dirección académica de la Dra. Betzabé Magdalena Tello Ponce. Ejecución prevista de enero a junio de 2027. Pendientes la revisión, las firmas electrónicas y la formalización por Titulación.
+
+## Expediente anterior y decisiones de referencia
+
 - Actualizado: 2026-12-10 (America/Guayaquil).
 - Etapa: expediente v1.3 ajustado para revisión del equipo y tutor. [Expediente editable y requisitos pendientes](expediente/v1.3/LEEME.md).
 - Equipo: Jorge Criollo, investigador principal formal, y José Hidalgo, investigador 2. 225 horas estimadas por integrante. El tutor, el programa y otros campos personales pendientes se completarán antes de firmar.
