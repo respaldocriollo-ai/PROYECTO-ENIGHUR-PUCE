@@ -2,6 +2,8 @@
 
 **Vigente.** [Plan inicial para la Unidad de Titulación](titulacion/README.md). Equipo de dos investigadores bajo la dirección académica de la Dra. Betzabé Magdalena Tello Ponce. Ejecución prevista de enero a junio de 2027. Pendientes la revisión, las firmas electrónicas y la formalización por Titulación.
 
+**Actualización 2026-12-17:** el equipo compartió el archivo completo «Formulario ENIGHUR PUCE v1 Md Criollo Md Hidalgo.docx» como copia para revisión de la Dra. Tello. Su original se conserva en el respaldo local y su copia en GitHub está cifrada. Se prepararon descargas directas completas con los datos que el usuario aportó. [Registro de esta versión](titulacion/REGISTRO_VERSION_PRESENTADA_DRA_TELLO.md). La regla permanente de conservar datos aportados en descargas se registra en DEC-0012; no autoriza su publicación en claro.
+
 ## Expediente anterior y decisiones de referencia
 
 - Actualizado: 2026-12-10 (America/Guayaquil).

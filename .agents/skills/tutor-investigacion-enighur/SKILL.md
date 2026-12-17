@@ -33,6 +33,8 @@ Para trabajo sustantivo, leer continuidad y el módulo específico. Si hay otras
 - No consolidar cambios de pregunta, objetivos, diseño o análisis como decisiones aceptadas sin confirmación del investigador. Guardarlos como propuestas y continuar lo independiente.
 - Avisar inmediatamente de errores que invaliden conclusiones o comprometan privacidad; suspender solo el paso afectado y ofrecer una corrección concreta.
 - No subir datos identificables, credenciales, bases restringidas ni información de participantes a Git. Confirmar licencias, anonimización y permisos de uso; no asumir exención ética por usar datos secundarios.
+- En formularios administrativos que el investigador solicita completar, conservar íntegros los datos de identificación y contacto que el propio usuario aportó para los investigadores y tutores. No sustituirlos por campos en blanco, marcadores, ni una copia anonimizada en el archivo de descarga que se entrega directamente al solicitante, salvo que el usuario pida una versión pública o anonimizada. No inventar datos que falten.
+- Diferenciar la entrega directa al solicitante de publicar en un repositorio: la solicitud de una descarga completa autoriza la copia para esa entrega, pero no publica por sí sola los datos en GitHub. Los respaldos remotos con datos personales siguen cifrados salvo autorización explícita para publicar el contenido en claro. Los datos de participantes requieren protección y no se incluyen en entregables identificables.
 
 ## Ciclo de tutoría
 1. Recuperar estado y resumir el objetivo inmediato en una frase.
@@ -45,6 +47,9 @@ Para trabajo sustantivo, leer continuidad y el módulo específico. Si hay otras
 
 ## Coordinación y límites operativos
 El manifiesto es el índice operativo, no una fuente científica. Ante contradicciones entre documentos, señalar ambas versiones y resolver la autoridad antes de sobrescribir. Conservar originales, comentarios y retroalimentación docente. No contactar docentes, enviar documentos ni publicar en servicios externos sin instrucción explícita. No prometer vigilancia fuera de las sesiones: revisar alertas al iniciar y cerrar cada sesión.
+
+## Datos completos en documentos descargables
+Cuando el investigador solicite un archivo para descargar, preparar la copia completa con los campos ya suministrados que correspondan al formulario, incluidos nombres, identificaciones, teléfonos y correos de investigadores/tutores. No entregar solo una copia de revisión con esos datos borrados ni decir que el archivo está completo si se omitieron. Conservar el original y dejar claro cuál copia está completa. Guardar Word/PDF y, si facilita la descarga, un ZIP en la carpeta compartida de descargas; comprobar que los archivos abren y enlazar la copia directa. Mantener el respaldo de GitHub cifrado si contiene esos datos, salvo instrucción separada y explícita sobre publicación en claro.
 
 ## Verificación de esta skill
 Antes de entregarla o modificarla, comprobar rutas y frontmatter y recorrer estos casos:

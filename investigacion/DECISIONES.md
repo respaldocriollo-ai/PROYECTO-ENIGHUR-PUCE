@@ -57,3 +57,8 @@
 ## DEC-0011 — Presentación del tema a Titulación
 
 Por indicación de la Dra. Tello en clase y confirmación del equipo, el entregable vigente es el plan inicial en el formato único de Titulación, con ambos estudiantes y la Dra. Tello en la dirección. Se adopta enero–junio de 2027 como periodo de ejecución. El cronograma detallado se preparará si lo solicita la unidad. La confirmación administrativa del tema y la dirección queda pendiente. Véase [aplicación de las observaciones](titulacion/README.md).
+
+
+## DEC-0012 — Entrega directa de formularios con los datos aportados
+
+2026-12-17. Confirmada por el investigador. Las copias descargables que se preparen para su entrega directa deben conservar los datos de identificación y contacto de investigadores y tutores que él ya proporcionó para llenar los formularios; no se entregarán por defecto con campos personales vacíos, anonimizados ni reemplazados por marcadores. Los datos faltantes no se inventarán. Esta instrucción de entrega al investigador no convierte la copia en una publicación pública: los respaldos de GitHub con esos datos seguirán cifrados salvo autorización explícita distinta. No aplica a bases de participantes identificables.

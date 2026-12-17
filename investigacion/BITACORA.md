@@ -112,3 +112,8 @@ Se recuperaron los datos de la tutora de la plantilla, se retiró la fila de met
 ## 2026-12-17 — Copia para revisión de la Dra. Tello
 
 Se archivó, sin editar, el Word que el equipo identificó como su primer formato para presentar a la Dra. Tello: `Formulario ENIGHUR PUCE v1 Md Criollo Md Hidalgo.docx`. La copia original con datos personales se mantiene en `respaldos/local/titulacion/`, excluida de Git; se creó un respaldo cifrado para el repositorio. El documento contiene título, problema, justificación, pregunta, cinco objetivos, dos hipótesis con sus nulas, metodología, consideraciones éticas y de género, y 18 referencias Vancouver. En este archivo, la referencia 7 es Claro et al. y la 9 es la guía de uso ENIGHUR del INEC. Se registró el estado sin modificarlo ni considerarlo aprobado; las observaciones de la tutora y la revisión de citas quedan como siguiente etapa. [Registro de versión para continuidad](titulacion/REGISTRO_VERSION_PRESENTADA_DRA_TELLO.md).
+
+
+## 2026-12-17 — Regla de entrega completa en descargas
+
+A petición del investigador se añadió DEC-0012 y se actualizó la skill `tutor-investigacion-enighur`: los formularios que se entreguen directamente al usuario conservarán los datos de identificación y contacto ya proporcionados para investigadores/tutores, sin campos en blanco por defecto. Se prepararon copias directas Word y ZIP del formulario recibido y se verificó que el DOCX coincide byte por byte con el original y que el ZIP abre. GitHub conserva los datos únicamente en respaldo cifrado; no se publicó el formulario en claro. Los datos ausentes no se inventan y la regla no se aplica a datos identificables de participantes.
