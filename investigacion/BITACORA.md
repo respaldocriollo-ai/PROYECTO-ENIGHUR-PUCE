@@ -99,3 +99,7 @@ A petición del investigador se creó una guía complementaria al protocolo en P
 ## 2026-12-10 — Reseña de artículos principales
 
 Se amplió la guía para presentación con seis reseñas breves de antecedentes relevantes. Se diferenció el artículo de Meneses Quelal (misma ENIGHUR, antecedente empírico ecuatoriano) del de Fiedler y Yadav (referente metodológico sobre integración de medidas de hogar y persona). Se añadieron comparadores de Perú y Brasil y trabajos sobre módulos y categorías. Se especifica que ninguno valida por sí solo los indicadores ni el estudio actual. La guía revisada v1.1 se conserva con Word y PDF en el [expediente v1.3](expediente/v1.3/LEEME.md), dentro del ZIP actualizado.
+
+## Corrección del formato del plan de titulación
+
+Se completó la plantilla original sin rehacer su composición. Se compararon los componentes del Word y se comprobó que cabeceras, pie, gráficos y estilos mantienen los archivos originales. Se preparó la versión 1.1 para descarga como ZIP y una copia completa cifrada. [Descargas y alcance](titulacion/README.md).

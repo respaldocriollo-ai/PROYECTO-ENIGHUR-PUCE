@@ -10,3 +10,10 @@ La Dra. Betzabé Magdalena Tello Ponce indicó en clase que dirigirá este proye
 | Minutos 43–52 | Establecimientos y consentimiento individual no aplican. Se explicaron los cuatro principios bioéticos y el uso de la variable sexo. Se prevén scripts de R con survey en jamovi. Firman electrónicamente los investigadores y la directora antes del envío a Titulación. |
 
 Las identificaciones y los contactos constan en el formulario privado. El ZIP descargable contiene un único Word. La copia para recuperar con la identidad age del equipo es [Plan_inicial_ENIGHUR_PUCE_v1.zip.age](../../respaldos/Plan_inicial_ENIGHUR_PUCE_v1.zip.age). El respaldo de los dos originales recibidos se conserva cifrado por separado. Pendientes de confirmación por el equipo: especialidad, nivel/semestre, correos personales, fecha y firmas.
+
+## Versión 1.1 con el formato original
+
+El formulario corregido conserva el membrete, las marcas de fondo, la configuración de página, los encabezados, los pies, las instrucciones y las tablas de la plantilla adjunta. Se rellenaron las celdas de respuesta y el bloque de firmas, y se conservaron los cinco objetivos y el periodo enero–junio de 2027. El archivo publicado para revisión conserva los nombres y deja vacías las cédulas, los correos y los teléfonos. Para recuperar la versión completa se usa la identidad age con la copia cifrada.
+
+- [Word de revisión descargable como ZIP](descargas/Plan_inicial_ENIGHUR_PUCE_v1.1_revision.zip)
+- [Formulario completo cifrado](../../respaldos/Plan_inicial_ENIGHUR_PUCE_v1.1.zip.age)
