@@ -25,3 +25,7 @@ La revisión amplía el problema y la justificación, recupera las 18 referencia
 - [Descarga directa del Word de revisión en ZIP](descargas/Plan_inicial_ENIGHUR_PUCE_v1.2_revision.zip)
 - [Formulario completo cifrado](../../respaldos/Plan_inicial_ENIGHUR_PUCE_v1.2.zip.age)
 - [Revisión detallada por sección](REVISION_v1.2.md)
+
+## Copia entregada para revisión de la Dra. Tello
+
+El 17 de diciembre de 2026, el equipo compartió `Formulario ENIGHUR PUCE v1 Md Criollo Md Hidalgo.docx` como su primer formato para revisión. Se preservó exactamente como fue recibido. Debido a que contiene datos de contacto e identificación, el original permanece excluido de Git en `respaldos/local/titulacion/`; el respaldo versionado es cifrado. Consulta el [registro de contenido y continuidad](REGISTRO_VERSION_PRESENTADA_DRA_TELLO.md). Las observaciones de la Dra. Tello aún están pendientes.

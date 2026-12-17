@@ -107,3 +107,8 @@ Se completó la plantilla original sin rehacer su composición. Se compararon lo
 ## Revisión académica del plan de titulación v1.2
 
 Se recuperaron los datos de la tutora de la plantilla, se retiró la fila de metodóloga y se revisaron problema, justificación, hipótesis, criterios y análisis por objetivo. Las 18 fuentes quedaron en orden de primera aparición. Se comprobó el ZIP, el membrete y la paginación A4 de seis páginas. [Detalle por sección](titulacion/REVISION_v1.2.md).
+
+
+## 2026-12-17 — Copia para revisión de la Dra. Tello
+
+Se archivó, sin editar, el Word que el equipo identificó como su primer formato para presentar a la Dra. Tello: `Formulario ENIGHUR PUCE v1 Md Criollo Md Hidalgo.docx`. La copia original con datos personales se mantiene en `respaldos/local/titulacion/`, excluida de Git; se creó un respaldo cifrado para el repositorio. El documento contiene título, problema, justificación, pregunta, cinco objetivos, dos hipótesis con sus nulas, metodología, consideraciones éticas y de género, y 18 referencias Vancouver. En este archivo, la referencia 7 es Claro et al. y la 9 es la guía de uso ENIGHUR del INEC. Se registró el estado sin modificarlo ni considerarlo aprobado; las observaciones de la tutora y la revisión de citas quedan como siguiente etapa. [Registro de versión para continuidad](titulacion/REGISTRO_VERSION_PRESENTADA_DRA_TELLO.md).
